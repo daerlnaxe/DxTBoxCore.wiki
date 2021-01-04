@@ -1,5 +1,5 @@
 ### Examples (button to launch):
- * With class inheriting from I_ASBase (TestProgressCollec):
+ * With class inheriting from I_ASBase (TestProgressCollec is a provided example you can find in the library):
 
 
 ```
@@ -37,7 +37,9 @@
             };
             db2.ShowDialog();        
         }
-
+```
+ * Example of method to use with Maou
+```
         /// <summary>
         /// A method just to show
         /// </summary>
