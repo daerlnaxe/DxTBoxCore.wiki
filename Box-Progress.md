@@ -1,5 +1,6 @@
-### Examples (button to launch):
- * With class inheriting from I_ASBase (TestProgressCollec is a provided example you can find in the library):
+## Help
+ ### Examples (button to launch):
+  * With class inheriting from I_ASBase (TestProgressCollec is a provided example you can find in the library):
 
 
 ```
