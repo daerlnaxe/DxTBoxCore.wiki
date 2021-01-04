@@ -21,7 +21,7 @@
 	// TaskToRun must implement I_ASBase interface from my library
 ``` 
 
- * With a method encapsuled into the class "Maou"
+ * With a method encapsuled into the class "Maou" (a generic class to avoid to create a class if not needed)
 ```
         DxAsCollecProgress db2;
         private void test(object sender, System.Windows.RoutedEventArgs e)
