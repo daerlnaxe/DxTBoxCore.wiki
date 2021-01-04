@@ -1,6 +1,6 @@
 ## Help
  ### Examples (button to launch):
-  * With class inheriting from I_ASBase (TestProgressCollec is a provided example you can find in the library):
+  * Example 1: With class inheriting from I_ASBase (TestProgressCollec is a provided example you can find in the library):
 
 
 ```
@@ -22,7 +22,7 @@
 	// TaskToRun must implement I_ASBase interface from my library
 ``` 
 
- * With a method encapsuled into the class "Maou" (a generic class to avoid to create a class if not needed)
+ * Example 2: With a method encapsuled into the class "Maou" (a generic class to avoid to create a class if not needed)
 ```
         DxAsCollecProgress db2;
         private void test(object sender, System.Windows.RoutedEventArgs e)
