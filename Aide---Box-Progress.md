@@ -1,5 +1,5 @@
 ### Examples (button to launch):
- * With class inheriting from I_ASBase:
+ * With class inheriting from I_ASBase (TestProgressCollec):
 
 
 ```
@@ -9,7 +9,7 @@
 	{
 		db2 = new DxAsCollecProgress(DxTBLang.File)
 		{
-			TaskToRun = new TestProgressCollec()
+			TaskToRun = new TestProgressCollec()    // TestProgressCollec is a sample given 
 			{                  
 				// --- TaskToRun Properties
 			},
@@ -19,6 +19,23 @@
         }
 
 	// TaskToRun must implement I_ASBase interface from my library
+``` 
+
+ * With a method encapsuled into the class "Maou"
 ```
- 
- * With a method encapsuled into
+        DxAsCollecProgress db2;
+        private void test(object sender, System.Windows.RoutedEventArgs e)
+        {
+
+            db2 = new DxAsCollecProgress(DxTBLang.File)
+            {
+                TaskToRun = new Maou<object>()
+                {
+                    ToRun = Foo
+
+                },                    
+            };
+            db2.ShowDialog();        
+        }
+
+```
