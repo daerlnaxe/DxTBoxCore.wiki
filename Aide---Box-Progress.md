@@ -38,4 +38,28 @@
             db2.ShowDialog();        
         }
 
+        /// <summary>
+        /// A method just to show
+        /// </summary>
+        /// <param name="tP">Used by the model implemented</param>
+        /// <returns>
+        /// What you need, Maou is generic, if you need void let it on 'object'
+        /// </returns
+        private object Foo(I_ASBase tP)
+        {
+            while (!tP.CancelToken.IsCancellationRequested)   // Stop program if cancel is requested
+            {
+                while (tP.IsPaused) // Pause task when user click to close window
+                {
+                    Debug.WriteLine("I stop the world and melt with you");
+                    Thread.Sleep(100);
+                }
+                Debug.WriteLine("Moving forward using all my breath");
+                Thread.Sleep(100);
+            }
+
+            Debug.WriteLine("Dream of better lives the kind which never hates");
+            return null;
+        }
+
 ```
