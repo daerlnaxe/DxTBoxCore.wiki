@@ -39,7 +39,7 @@
             db2.ShowDialog();        
         }
 ```
- * Example of method to use with Maou
+ * Annex: an example of method to use with Maou
 ```
         /// <summary>
         /// A method just to show
