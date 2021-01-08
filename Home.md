@@ -7,9 +7,10 @@
 - You can browse through the wiki by the right menu according to your preferred language.
 - Vous pouvez naviguer dans le wiki par le menu de droite en fonction de votre langue préférée.
 
-### Note:
-- English parth will always be more up to date.
+### Notes:
+- English parth will always be more up to date
 - La partie Anglaise sera toujours la plus à jour.
+
 
 
 
