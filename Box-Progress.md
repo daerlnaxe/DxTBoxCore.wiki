@@ -79,7 +79,7 @@ private void test(object sender, System.Windows.RoutedEventArgs e)
 <details open>
   <summary><b>Annex method used by example 2:</b></summary>
 <p>
-  an example of method to use with Maou
+  An example of method to use with Maou
 
 ```
         /// <summary>
