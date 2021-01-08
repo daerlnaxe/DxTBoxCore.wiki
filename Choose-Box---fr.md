@@ -1,7 +1,7 @@
 ## Menu:
- - [Features](Fonctions)
- - Changements(Changements)
- - Aide(Aide)
+ - [Features](#Fonctions)
+ - [Changements](#Changements)
+ - [Aide](#Aide)
 
 ## Fonctions:
 ## Changements:
