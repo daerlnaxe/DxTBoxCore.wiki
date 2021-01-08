@@ -17,6 +17,26 @@
 
 [Retour menu](#Menu)
 
+## Fonctions
+ Les fonctions ne concernent que les deux dernières boites de progression 'DxAsCollecProgress' et 'DxAsProgress'
+
+- Basé sur un système avec modèle/code à part.
+- Systeme d'interfaces et classes abstraites afin de permettre l'utilisation avec d'autres modeles.
+     * Le système d'interface I_ASBase a un token pour clore la tâche.
+     * Le système d'interface I_ASBase a un booléen pour mettre en pause si vous l'intégrez à votre algorithme.
+- Au sujet des fenêtres:
+     * Elles utilisent le booléen pause lorsque l'utilisateur clique sur fermer afin de permettre la mise en pause de l'algorithme.
+     * Elles fonctionnement avec tâche en fond.
+     * Elles se terminent seules en passant leur méthode de fermeture à la tâche.
+     * Elles se ferment en thread-safe mode si l'utilisateur appuie sur le bouton de fermeture (demande avant)
+- Au sujet de la classe asbtraite:
+     * La méthode de lancement de la tâche incorpore un délais de 50ms avant de lancer la tâche
+     * La méthode de lancement ajoute la fermeture de la fenêtre à la fin de la tâche.
+
+[Retour menu](#Menu)
+
+***
+
 ***
 ## Help
 
