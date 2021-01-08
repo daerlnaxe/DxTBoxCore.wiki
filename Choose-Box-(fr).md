@@ -67,7 +67,7 @@
 
 ## Aide:
 <details open>
-  <summary>Classes</summary>
+  <summary><b>Classes</b></summary>
 <p>
 -  Models:
     * M_ChooseFolder:  
@@ -80,7 +80,7 @@
   
 
 <details open>
-  <summary>Exemples:</summary>
+  <summary><b>Exemples:</b></summary>
 <p>
 - Fenêtre pour ne choisir que les dossiers:
 
