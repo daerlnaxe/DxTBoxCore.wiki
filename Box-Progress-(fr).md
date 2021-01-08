@@ -41,12 +41,24 @@
 ## Changements:
 
 <details open>
-  <summary><b>Version:</b></summary>
+  <summary><b>Version 2.0.0.1 (En cours):</b></summary>
 
 <p>   
-- 
+- Ajout: Une classe générique dérivée d'I_ASBase en charge d'encapsuler n'importe quelle méthode passée afin de rendre compatible avec le système.
+- Correction: La box de collec avait un bug relatif à la fermeture
 </p>
 </details>
+
+<details open>
+  <summary><b>Version 2.0.0.0:</b></summary>
+
+<p>   
+- Migration de .Net FrameWork à .Net Core
+</p>
+</details>
+
+
+[Retour menu](#Menu)
 
 
 [Retour menu](#Menu)
