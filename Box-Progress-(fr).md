@@ -1,3 +1,15 @@
+ * Boites de progression (simple et double):
+	- Basé sur un système avec modele à part.
+ 	- Systeme d'interfaces et classes abstraites afin de permettre d'autres modeles.
+  		* Le système d'interface I_ASBase permet de posséder un token pour clore la tâche et un booléen pour la mettre en pause si vous l'intégrez à votre algorithme. Ce booléen est activé lorsque l'utilisateur clique pour fermer afin de permettre la mise en pause de l'algorithme.
+ 	- Fonctionnement avec tâche en fond
+ 	- Fenêtre se termine seule
+ 	- Fenêtre se ferme si l'utilisateur appuie sur le bouton de fermeture (demande avant)
+	- La methode de lancement de la tâche incluse dans la classe abstraite incorpore un délais de 50ms avant de lancer la tâche et ajoute la fermeture de la fenêtre à la fin de la tâche.
+
+
+
+
 ## Aide
  ### Exemples (lancement par un bouton):
   * Exemple 1: Avec une classe héritant de 'I_ASBase' (TestProgressCollec est un exemple fournit que vous pouvez trouver dans la librairie):
