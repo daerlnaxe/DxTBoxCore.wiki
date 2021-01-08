@@ -11,9 +11,9 @@
 ***
 
 ## Menu:
- - [Fonctions](#Fonctions)
- - [Changements](#Changements)
- - [Aide](#Aide)
+ - [Features](#Features)
+ - [Changelog](#Changelog)
+ - [Help](#Help)
 
 ***
 
