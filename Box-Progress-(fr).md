@@ -6,6 +6,20 @@
 
 ***
 
+## Description
+ Contains everything you need to show a progress box with a task behind launched by the box itselves (you don't have to create the task)
+
+<img src="https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsSimpleProgress_tmp.png" alt="Screenshot(s)"
+	title="Temporary Screenshot" width="800" />
+
+<img src="https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsDoubleProgress_tmp.png" alt="Screenshot(s)"
+	title="Temporary Screenshot" width="800" />
+
+[Retour menu](#Menu)
+
+***
+
+## Fonctions
 
  * Boites de progression (simple et double):
 	- Basé sur un système avec modele à part.
