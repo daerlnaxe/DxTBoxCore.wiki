@@ -25,7 +25,7 @@
   </ul>
 </details>
   <!-- Français --> 
-<details open="">
+<details>
   <summary>Wiki Fran&ccedil;ais</summary>
   <ul>
     <!-- Box Progress --> 
