@@ -17,6 +17,8 @@
         </ul>
       </details>
     </li>
+    <!-- Choose Box --> 
+    <li value="2"><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box-(fr)">ChooseBox:</a> </li>
   </ol>
 </details>
   <!-- Français --> 
