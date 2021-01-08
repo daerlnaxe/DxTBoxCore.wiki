@@ -35,7 +35,21 @@
      * La méthode de lancement de la tâche incorpore un délais de 50ms avant de lancer la tâche
      * La méthode de lancement ajoute la fermeture de la fenêtre à la fin de la tâche.
 
+[Retour menu](#Menu)
 
+***
+## Changements:
+
+<details open>
+  <summary><b>Version:</b></summary>
+
+<p>   
+- 
+</p>
+</details>
+
+
+[Retour menu](#Menu)
 
 
 ## Aide
