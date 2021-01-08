@@ -21,7 +21,7 @@
 </details>
   <!-- Français --> 
 <details>
-  <summary><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Menu---fr">Wiki Français</a></summary>
+  <summary><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Main-(fr)">Wiki Français</a></summary>
   <ol>
     <!-- General -->
     <li>
