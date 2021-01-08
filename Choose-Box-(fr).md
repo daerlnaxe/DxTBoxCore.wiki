@@ -1,9 +1,10 @@
-***
-
 ## Menu:
+ - [Description](#Description)
  - [Fonctions](#Fonctions)
  - [Changements](#Changements)
  - [Aide](#Aide)
+
+***
 
 ## Description
  Contient le nécessaire pour sélectionner des fichiers ou des dossiers dans une fenêtre
