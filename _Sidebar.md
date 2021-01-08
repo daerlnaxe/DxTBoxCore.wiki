@@ -2,40 +2,40 @@
 <!-- Anglais --> 
 <details>
   <summary>English Wiki</summary>
-  <ul>
+  <ol>
     <!-- Box Progress --> 
     <li>
       <details open="">
         <summary>Box Progress:</summary>
-        <ol>          
+        <ul>          
           <li value=2><a href="&quot;https://github.com/daerlnaxe/DxTBoxCore/wiki/Box-Progress---Help">Help</a></li>
-        </ol>
+        </ul>
         </details>
     </li>
     <!-- Choose Box -->        
     <li>
       <details open="">
         <summary>Choose Box:</summary>
-        <ol>
+        <ul>
           <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box---Features) - [Help](https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box---Help">Features</a>
           </li> 
-        </ol>
+        </ul>
       </details>
     </li>
-  </ul>
+  </ol>
 </details>
   <!-- Français --> 
 <details>
   <summary>Wiki Fran&ccedil;ais</summary>
-  <ul>
+  <ol value=2>
     <!-- Box Progress --> 
     <li>
       <details open="">
         <summary>Choose Box:</summary>      
-        <ol>
+        <ul>
           <li value=3><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box---Development-(Fr)">Development - fr</a></li>
-        </ol>
+        </ul>
       </details>
     </li>
-  </ul>
+  </ol>
 </details>
