@@ -1,10 +1,12 @@
 # Summary
-<details>
+<details open>
     <summary>
       Box Progress:
     </summary>
     <ul>
-     - [Help](https://github.com/daerlnaxe/DxTBoxCore/wiki/Box-Progress---Help)
+<ui>
+<a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Box-Progress---Help" >Help</a>
+</ui>
     </ul>
 </details>
 
