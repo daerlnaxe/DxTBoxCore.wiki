@@ -1,7 +1,7 @@
 ## Description
- Contient le nécessaire pour sélectionner des fichiers ou des dossiers dans une fenêtre
+ Contains everything you need to select files or folders in a window (English version by default).
 
-![](https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/TreeView2.png)
+![French Version](https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/TreeView2.png)
 
 ***
 
