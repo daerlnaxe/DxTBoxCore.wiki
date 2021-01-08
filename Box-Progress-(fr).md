@@ -9,6 +9,7 @@
 ## Description
  Contient tout ce dont vous avez besoin pour afficher une boite gérant la progression d'une tâche en fond, lancée par la box elle-même (vous n'avez pas besoin de créer la tâche)
 
+Les screenshots sont temporaires
 <img src="https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsSimpleProgress_tmp.png" alt="Screenshot(s)"
 	title="Temporary Screenshot" width="800" />
 
