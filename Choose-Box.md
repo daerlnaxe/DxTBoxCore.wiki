@@ -13,14 +13,14 @@
 ***
 
 ## Features:
- - L'algorithme concernant la liste des fichiers et dossiers est totalement séparé de la fenêtre, réutilisable pour n'importe quelle fenêtre
- - Possibilité d'afficher les fichiers ou non.
- - Possibilité de ne pas permettre la sélection des fichiers (accélère la navigation pour l'utilisateur)
- - Anglais/Français (dépend du langage de l'os, voir dans DxTBLang pour ajouter une langue)
- - Fonction de recherche dans les branches pour retrouver un chemin, stoppe à la dernière partie valable du chemin
- - Possibilité de masquer des dossiers
- - Deux classes déjà implémentées permettent de rapidement paramétrer le model à passer
- - Contient une classe abstract contenant le principal algorithme, commun pour les fichiers et dossiers.
+ - The algorithm concerning the list of files and folders is completely separate from the window, reusable for any window.
+ - Possibility to display the files or not.
+ - Possibility to not allowing file selection (speeds up navigation for the user).
+ - English/French (depends on the OS language, see in DxTBLang to add a language).
+ - Branch search function to find a path, stops at the last valid part of the path.
+ - Possibility to mask some directories.
+ - Two classes already implemented allow you to quickly set the parameters of the model to be passed (One is dedicated to select only folders)
+ - Contains an abstract class containing the main algorithm, common for files and folders.
 
 [Back to menu](#Menu)
 
