@@ -2,7 +2,7 @@
 ## Menu:  
  - Todo ChooseBox:
 
-## Todo ChooseBox(#Todo ChooseBox):
+## Todo ChooseBox(#Todo-ChooseBox):
  - [ ] Refresh complet (En test)
 		- graphique
 		- séparer view/view-model/model
