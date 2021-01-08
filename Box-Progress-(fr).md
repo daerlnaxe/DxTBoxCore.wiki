@@ -53,6 +53,7 @@
   <summary><b>Version 2.0.0.0 (04/01/2021):</b></summary>
 
 <p>   
+
 - Migration de .Net FrameWork à .Net Core
 - Création d'un système de box progress qui gère seul en fond une tâche qu'on lui passe.
 - Le système est créé pour totalement dissocier le modèle de la fenêtre
