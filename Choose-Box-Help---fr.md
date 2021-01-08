@@ -5,7 +5,7 @@
 * M_ChooseRaw:  
   Basique héritage de la classe abstraite
 
-## Examples:
+## Exemples:
 * Fenêtre pour ne choisir que des dosssiers
 
 ```
