@@ -13,7 +13,7 @@ Les screenshots sont temporaires
 <img src="https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsSimpleProgress_tmp.png" alt="Screenshot(s)"
 	title="Temporary Screenshot" width="800" />
 
-<img src="https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsDoubleProgress_tmp.png" alt="Screenshot(s)"
+<img src="https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsDoubleProgress.png" alt="Screenshot(s)"
 	title="Temporary Screenshot" width="800" />
 
 [Retour menu](#Menu)
