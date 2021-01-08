@@ -41,3 +41,10 @@
 -  
 </p>
 </details>
+
+<details open>
+  <summary>Exemples</summary>
+<p>
+-  
+</p>
+</details>
