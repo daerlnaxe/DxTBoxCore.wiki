@@ -1,1 +1,20 @@
-?
+# Todo:
+ - [ ] Refresh complet (En test)
+		- graphique
+		- séparer view/view-model/model
+		- Utiliser les ressources pour le texte
+ - [ ] Réfléchir à merger le build pour lecteur et le build pour les autres drives
+ - [ ] Nettoyer le code commenté si pas de bugs constatés
+ - [ ] Voir pour vider les enfants quand collapsé
+ - [ ] Trouver ou faire un icone pour le dossier "downloads"
+ - [ ] Intégrer le système de gestion des erreurs sur la textbox de recherche (dont le refus de laisser un chemin finir par \
+ - [ ] Intégrer la commande paste par le menu item, de sorte de lancer directement la recherche
+ - [x] Mettre la possibilité de sensibilité à la casse dans la comparaison
+ - [x] Locker la possibilité de sélectionner un dossier sur un select folder
+ - [x] Locker la possibilité de sélectionner un fichier sur un select file
+ - [x] Collapser les enfants
+ - [x] Booléen pour utiliser les fonctions d'affichage des fichiers
+ - [x] Expanse semble ne fonctionner qu'une fois'
+ - [x] Afficher aussi les fichiers
+ - [x] Peut être voir pour la recherche car ça ralentit pas mal, ou faire une icone.
+ - [x] ~~Réfléchir si on doit laisser le signal remonter les parents~~ => Bug: engendre une panne cyclique
