@@ -1,8 +1,8 @@
 # Just For Me / Juste pour moi
 ## Menu:  
- - Todo ChooseBox[create an anchor](#anchors-in-markdown):
+ - Todo ChooseBox(#Todo ChooseBox):
 
-## Todo ChooseBox(#ChooseBox):
+## [Todo ChooseBox]:
  - [ ] Refresh complet (En test)
 		- graphique
 		- séparer view/view-model/model
