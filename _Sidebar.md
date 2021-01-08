@@ -4,14 +4,7 @@
   <summary><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Menu">English Wiki</a></summary>
   <ol>
     <!-- Box Progress --> 
-    <li>
-      <details open="">
-        <summary>Box Progress:</summary>
-        <ul>          
-          <li value=2><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Box-Progress---Help">Help</a></li>
-        </ul>
-        </details>
-    </li>
+    <li>Box Progress:</li>
     <!-- Choose Box -->        
     <li value="3">
       <details open="">
