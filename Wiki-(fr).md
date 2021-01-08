@@ -1,5 +1,5 @@
 <details open>
-  <summary >Menu</summary>
+  <summary ><b>Menu<b></summary>
   <ol>
     <!-- General -->
     <li>
