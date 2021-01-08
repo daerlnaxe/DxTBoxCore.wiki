@@ -40,8 +40,11 @@ the Functions only concern the last two progress boxes 'DxAsCollecProgress' and 
 <details open>
   <summary><b>Version 2.0.0.1 (Work In Progress):</b></summary>
 
-<p>   
+<p> 
+  
 - Add: A generic class inheriting 'I_ASBase' encapsulating any method in order to make it compatible for the windows.
+- Maou is now partial, you can complete it to add as many parameters you need.
+- MaouEvo complements the Maou class to allow you to pass a parameter, modifying the behaviour. You can use it as inspiration to create a class for your own use.
 - Bugfix: The collec box had a bug relative to the closing.
 </p>
 </details>
