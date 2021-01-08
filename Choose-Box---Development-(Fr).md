@@ -18,7 +18,7 @@
 ## ChooseBox:
 ### Notes: 
  - L'explorer de windows ne collapse pas les anciens dossiers quand on déploie une autre branche:
-  * Le choix a été fait de collapser quand on utilise le mode recherche uniquement
+   * Le choix a été fait de collapser quand on utilise le mode recherche uniquement
 
 ### Todo:
  - [ ] Refresh complet (En test)
