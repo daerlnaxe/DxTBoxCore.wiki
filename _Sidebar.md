@@ -7,21 +7,7 @@
     <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Box-Progress">Box Progress</a></li>
     <!-- Choose Box --> 
     <li value="2"><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box">ChooseBox:</a> </li>
-    <!-- Choose Box -->        
-    <li value="2">
-      <details open="">
-        <summary>Choose Box:</summary>
-        <ul>
-
-          <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box---Features">Features</a></li>
-          <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box---Help">Help</li>
-
-        </ul>
-      </details>
-    </li>
-
   </ol>
-
 </details>
   <!-- Français --> 
 <details>
