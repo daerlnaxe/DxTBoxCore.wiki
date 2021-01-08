@@ -20,8 +20,7 @@
 ***
 
 ## Fonctions
-
- * Boites de progression (simple et double):
+ Les fonctions ne concernent que les deux dernières boites de progression 'DxAsCollecProgress' et 'DxAsProgress'
 	- Basé sur un système avec modele à part.
  	- Systeme d'interfaces et classes abstraites afin de permettre d'autres modeles.
   		* Le système d'interface I_ASBase permet de posséder un token pour clore la tâche et un booléen pour la mettre en pause si vous l'intégrez à votre algorithme. Ce booléen est activé lorsque l'utilisateur clique pour fermer afin de permettre la mise en pause de l'algorithme.
