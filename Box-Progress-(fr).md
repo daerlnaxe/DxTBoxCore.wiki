@@ -67,4 +67,4 @@
 
 ```
 
-Crédit pour les paroles au groupe Modern Talking pour l'excellente chanson "Melt with you"
+Crédit pour les paroles au groupe "Modern English" pour l'excellente chanson "Melt with you"
