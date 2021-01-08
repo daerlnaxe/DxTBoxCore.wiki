@@ -18,24 +18,24 @@
 [Retour menu](#Menu)
 
 ## Fonctions
- Les fonctions ne concernent que les deux dernières boites de progression 'DxAsCollecProgress' et 'DxAsProgress'
+the Functions only concern the last two progress boxes 'DxAsCollecProgress' and 'DxAsProgress'.
 
-- Basé sur un système avec modèle/code à part.
-- Systeme d'interfaces et classes abstraites afin de permettre l'utilisation avec d'autres modeles.
-     * Le système d'interface I_ASBase a un token pour clore la tâche.
-     * Le système d'interface I_ASBase a un booléen pour mettre en pause si vous l'intégrez à votre algorithme.
-- Au sujet des fenêtres:
-     * Elles utilisent le booléen pause lorsque l'utilisateur clique sur fermer afin de permettre la mise en pause de l'algorithme.
-     * Elles fonctionnement avec tâche en fond.
-     * Elles se terminent seules en passant leur méthode de fermeture à la tâche.
-     * Elles se ferment en thread-safe mode si l'utilisateur appuie sur le bouton de fermeture (demande avant)
-- Au sujet de la classe asbtraite:
-     * La méthode de lancement de la tâche incorpore un délais de 50ms avant de lancer la tâche
-     * La méthode de lancement ajoute la fermeture de la fenêtre à la fin de la tâche.
+- Based on système with splitted model/code.
+- System of interfaces and asbtract classes in order to permit using with different models.
+     * Interface system 'I_ASBase' has a token to stop the task.
+     * Interface system 'I_ASBase' has a boolean to pause task if you integrate it to your algorithm.
+- About the windows:
+     * Use pause boolean when user click on close in order to permit pause for the algorithm.
+     * Work with a task behind.
+     * Closing by itselves by passing a method to the task (auto).
+     * Closing in thread-safe mode if user click on close button (ask if close)
+- About the abstract class:
+     * Launch method of the task integrate a 50ms delay before to launch the task.
+     * Launch method add the closing method of the window at the end of the task.
 
 [Retour menu](#Menu)
 
-***
+
 
 ***
 ## Help
