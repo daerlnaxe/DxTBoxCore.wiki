@@ -1,6 +1,6 @@
 # Just For Me / Juste pour moi
 ## Menu:  
-  Todo ChooseBox:
+ - Todo ChooseBox:
 
 ## Todo ChooseBox:
  - [ ] Refresh complet (En test)
