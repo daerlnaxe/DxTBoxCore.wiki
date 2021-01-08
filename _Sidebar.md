@@ -15,7 +15,7 @@
 
           <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box---Features">Features</a></li>
           <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box---Help">Help</li>
-          </li> 
+
         </ul>
       </details>
     </li>
