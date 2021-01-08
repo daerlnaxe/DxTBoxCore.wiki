@@ -49,7 +49,7 @@
 </p>
 </details>
 
-<details open>
+<details>
   <summary><b>Version 2.0.0.0:</b></summary>
 
 <p>   
