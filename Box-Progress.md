@@ -23,7 +23,7 @@
 <details open>
   <summary>Classes</summary>
 <p>
--  WOK
+-  WOIK
 </p>
 </details>
 
@@ -31,7 +31,6 @@
   <summary><b>Example 1 (Class):</b></summary>
 <p>
   With a class inheriting from I_ASBase (TestProgressCollec is a provided example you can find in the library):
-
 
 ```
 DxAsCollecProgress db2;
@@ -48,32 +47,34 @@ private void test(object sender, System.Windows.RoutedEventArgs e)
     };
     db2.ShowDialog();        
 }
-
-
 ``` 
 </p>
 </details>
 
+<details open>
+  <summary><b>Example 2 (Method):</b></summary>
+<p>
 
-
-
- * Example 2: With a method encapsuled into the class "Maou" (a generic class to avoid to create a class if not needed)
+    With a method encapsuled into the class "Maou" (a generic class to avoid to create a class if not needed)
 ```
-        DxAsCollecProgress db2;
-        private void test(object sender, System.Windows.RoutedEventArgs e)
+DxAsCollecProgress db2;
+// Example with a button to launch
+// TaskToRun must implement I_ASBase interface from my library
+private void test(object sender, System.Windows.RoutedEventArgs e)
+{
+    db2 = new DxAsCollecProgress(DxTBLang.File)
+    {
+        TaskToRun = new Maou<object>()
         {
-
-            db2 = new DxAsCollecProgress(DxTBLang.File)
-            {
-                TaskToRun = new Maou<object>()
-                {
-                    ToRun = Foo
-
-                },                    
-            };
-            db2.ShowDialog();        
-        }
+            ToRun = Foo
+        },                    
+    };
+    db2.ShowDialog();        
+}
 ```
+</p>
+</details>
+
  * Annex: an example of method to use with Maou
 ```
         /// <summary>
