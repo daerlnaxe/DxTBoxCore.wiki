@@ -14,12 +14,11 @@
 [retour menu](#Menu)
 
 ## ChooseBox:
-# Notes: 
- * Dans la mesure du possible un nouveau système d'algorithmes dénués d'interfaces va être créé pour manager les transferts, il devrait probablement être écrit en .net Standart.
- * Box Choose: l'explorer de windows ne collapse pas les anciens dossiers quand on déploie une autre branche:
-		Le choix a été fait de collapser quand on utilise le mode recherche uniquement
+### Notes: 
+ - L'explorer de windows ne collapse pas les anciens dossiers quand on déploie une autre branche:
+  * Le choix a été fait de collapser quand on utilise le mode recherche uniquement
 
-# Todo:
+### Todo:
  - [ ] Refresh complet (En test)
 		- graphique
 		- séparer view/view-model/model
