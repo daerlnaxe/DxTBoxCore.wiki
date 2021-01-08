@@ -1,3 +1,17 @@
+## Description
+ Contains everything you need to show a progress box with a task behind launched by the box itselves (you don't have to create the task)
+
+![Temporary Screenshot](https://github.com/daerlnaxe/DxTBoxCore/blob/main/Screenshots/AsSimpleProgress.png) <= Screenshot(s)
+![Temporary Screenshot](https://github.com/daerlnaxe/DxTBoxCore/blob/main/Screenshots/AsDoubleProgress.png) <= Screenshot(s)
+***
+
+## Menu:
+ - [Fonctions](#Fonctions)
+ - [Changements](#Changements)
+ - [Aide](#Aide)
+
+***
+
 ## Help
  ### Examples (button to launch):
   * Example 1: With class inheriting from I_ASBase (TestProgressCollec is a provided example you can find in the library):
