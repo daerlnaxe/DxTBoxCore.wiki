@@ -30,13 +30,6 @@
 </details>
 
 
-<details>
-  <summary><b>Version 2.0.0.0:   </b></summary>
-<p>   
-- 
-</p>
-</details>
-
 [Retour menu](#Menu)
 
 ***
