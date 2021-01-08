@@ -12,6 +12,7 @@
  - L'algorithme concernant la liste des fichiers et dossiers est totalement séparé de la fenêtre, réutilisable pour n'importe quelle fenêtre
  - Possibilité d'afficher les fichiers ou non.
  - Possibilité de ne pas permettre la sélection des fichiers (accélère la navigation pour l'utilisateur)
+ - Anglais/Français (dépend du langage de l'os, voir dans DxTBLang pour ajouter une langue)
 
 [Retour menu](#Menu)
 
