@@ -1,3 +1,8 @@
+# Wiki State:
+- Wiki in English (Work in Progress)
+- Wiki in French (En cours)
+
+
 # Using of the Wiki / Utilisation du wiki
 - You can browse through the wiki by the right menu according to your preferred language.
 - Vous pouvez naviguer dans le wiki par le menu de droite en fonction de votre langue préférée.
@@ -6,8 +11,5 @@
 - English parth will always be more up to date.
 - La partie Anglaise sera toujours la plus à jour.
 
-# Wiki State:
-- Wiki in English (Work in Progress)
-- Wiki in French (En cours)
 
 
