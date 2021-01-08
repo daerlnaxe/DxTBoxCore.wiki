@@ -44,7 +44,7 @@
       <details open="">
         <summary><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box-(fr)">ChooseBox:</a></summary>      
         <ul>
-          <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/ChooseBox-Changelog---fr">Changements</a></li>
+
           <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box-Help---fr">Help</a></li>
         </ul>
       </details>
