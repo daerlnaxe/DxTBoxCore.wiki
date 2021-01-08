@@ -3,7 +3,10 @@
 
 <img src="https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsSimpleProgress_tmp.png" alt="Screenshot(s)"
 	title="Temporary Screenshot" width="800" />
-![](https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsDoubleProgress_tmp.png)Temporary Screenshot
+
+<img src="https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsDoubleProgress_tmp.png" alt="Screenshot(s)"
+	title="Temporary Screenshot" width="800" />
+
 
 ***
 
