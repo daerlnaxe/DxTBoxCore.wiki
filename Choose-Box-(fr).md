@@ -1,6 +1,6 @@
 ## Menu:
  - [Description](#Description)
- - [Features](#Fonctions)
+ - [Fonctions](#Fonctions)
  - [Changements](#Changements)
  - [Aide](#Aide)
 
