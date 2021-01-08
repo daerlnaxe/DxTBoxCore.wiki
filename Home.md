@@ -1,10 +1,10 @@
 # Using of the Wiki / Utilisation du wiki
-- Each page is in English and French, you can click on the menu to collapse/expand the section according to your preferences. 
-- Chaque page est en Anglais et Français, vous pouvez cliquer sur le menu pour réduire/agrandir la partie selon vos préférences. 
+- You can browse through the wiki by the right menu according to your preferred language.
+- Vous pouvez naviguer dans le wiki par le menu de droite en fonction de votre langue préférée.
 
 ### Note:
 - English parth will always be more up to date.
-- La partie Anglaise sera toujours plus à jour
+- La partie Anglaise sera toujours la plus à jour.
 
 # Wiki State:
 - Wiki in English (Work in Progress)
