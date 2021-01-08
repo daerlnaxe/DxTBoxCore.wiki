@@ -1,5 +1,5 @@
 # Wiki State:
-- Wiki in English (Work in Progress)
+- [Wiki in English](https://github.com/daerlnaxe/DxTBoxCore/wiki/Menu) (Work in Progress)
 - Wiki in French (En cours)
 
 
