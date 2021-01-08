@@ -42,7 +42,7 @@
     <!-- Choose Box --> 
     <li value="3">
       <details open="">
-        <summary>Choose Box:</summary>      
+        <summary>[Choose Box](https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box-(fr)):</summary>      
         <ul>
           <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/ChooseBox-Changelog---fr">Changements</a></li>
           <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box-Help---fr">Help</a></li>
