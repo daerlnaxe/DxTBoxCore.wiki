@@ -3,10 +3,14 @@
 
 ![](https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/TreeView2.png)
 
+***
+
 ## Menu:
  - [Fonctions](#Fonctions)
  - [Changements](#Changements)
  - [Aide](#Aide)
+
+***
 
 ## Fonctions:
  - L'algorithme concernant la liste des fichiers et dossiers est totalement séparé de la fenêtre, réutilisable pour n'importe quelle fenêtre
@@ -20,6 +24,7 @@
 
 [Retour menu](#Menu)
 
+***
 
 ## Changements:
 
@@ -52,6 +57,7 @@
 
 [Retour menu](#Menu)
 
+***
 
 ## Aide:
 <details open>
