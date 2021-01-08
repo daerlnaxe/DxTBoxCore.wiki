@@ -1,7 +1,7 @@
 ## Description:
 - DxTBoxCore is a library of .Net Core windows and algorithms.
 - The new version is based on a modular system allowing the windows to be completely separate from the code, and to provide a base code compatible with them, the purpose is there is very little to set up for use. (In progress)
-- L'ancienne version des fenêtres qui provient de la bibliothèque précédemment écrite en .Net Framework sera progressivement remplacée.
+- The old versions of the windows coming from the library previously written in .Net Framework will be gradually replaced.
 
 ***
 <details open>
