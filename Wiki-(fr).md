@@ -1,4 +1,6 @@
- <ol>
+<details>
+  <summary>Menu</summary>
+  <ol>
     <!-- General -->
     <li>
       <details open="">
@@ -12,3 +14,4 @@
     <li value="3"><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box-(fr)">ChooseBox:</a>
     </li>
   </ol>
+</details>
