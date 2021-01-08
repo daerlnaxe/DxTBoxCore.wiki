@@ -28,32 +28,34 @@
 </details>
 
 <details open>
-  <summary><b>Examples (button to launch):</b></summary>
+  <summary><b>Example 1 (Class):</b></summary>
 <p>
-  * Example 1: With class inheriting from I_ASBase (TestProgressCollec is a provided example you can find in the library):
+  With a class inheriting from I_ASBase (TestProgressCollec is a provided example you can find in the library):
+
+
+```
+DxAsCollecProgress db2;
+// Example with a button to launch
+// TaskToRun must implement I_ASBase interface from my library
+private void test(object sender, System.Windows.RoutedEventArgs e)
+{
+    db2 = new DxAsCollecProgress(DxTBLang.File)
+    {
+	TaskToRun = new TestProgressCollec()    // TestProgressCollec is a sample given 
+        {
+        	// --- TaskToRun Properties
+	},
+    };
+    db2.ShowDialog();        
+}
+
+
+``` 
 </p>
 </details>
 
 
 
-```
-	DxAsCollecProgress db2;
-
-	private void test(object sender, System.Windows.RoutedEventArgs e)
-	{
-		db2 = new DxAsCollecProgress(DxTBLang.File)
-		{
-			TaskToRun = new TestProgressCollec()    // TestProgressCollec is a sample given 
-			{                  
-				// --- TaskToRun Properties
-			},
-		};
-
-		db2.ShowDialog();        
-        }
-
-	// TaskToRun must implement I_ASBase interface from my library
-``` 
 
  * Example 2: With a method encapsuled into the class "Maou" (a generic class to avoid to create a class if not needed)
 ```
