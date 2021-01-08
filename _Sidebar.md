@@ -27,7 +27,7 @@
 </details>
   <!-- Français --> 
 <details>
-  <summary>Wiki Fran&ccedil;ais</summary>
+  <summary><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Menu---fr">Wiki Français</a></summary>
   <ol>
     <!-- Box Progress --> 
     <li value="2">
