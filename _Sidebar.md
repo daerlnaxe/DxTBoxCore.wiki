@@ -2,7 +2,7 @@
 <details open>
   <summary>Box Progress:</summary>
 
-  - [Help](https://github.com/daerlnaxe/DxTBoxCore/wiki/Box-Progress---Help")
+  - [Help](https://github.com/daerlnaxe/DxTBoxCore/wiki/Box-Progress---Help)
 </details>
 <details open>
   <summary>Choose Box:</summary>
