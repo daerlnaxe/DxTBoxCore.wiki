@@ -42,6 +42,15 @@
 </p>
 </details>
 
+
+<details open>
+  <summary><b>Version 2.0.0.0:   </b></summary>
+
+<p>   
+- Migration de .net Framework à .Net Core
+</p>
+</details>
+
 [Retour menu](#Menu)
 
 
