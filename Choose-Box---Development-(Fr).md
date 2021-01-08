@@ -1,7 +1,7 @@
 # Just For Me / Juste pour moi
   
   
-## Todo:
+## Todo ChooseBox:
  - [ ] Refresh complet (En test)
 		- graphique
 		- séparer view/view-model/model
