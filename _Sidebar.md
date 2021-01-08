@@ -10,9 +10,4 @@
   - [Development - fr](https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box---Development-(Fr))
 </details>
 
-<details open>
-  <summary>Just a Test:</summary>
 
-* Mouais
-* Bof
-</details>
