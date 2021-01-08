@@ -1,6 +1,8 @@
 ## Description
  Contient le nécessaire pour sélectionner des fichiers ou des dossiers dans une fenêtre
 
+![](https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/BoxChoose.png)
+
 ## Menu:
  - [Fonctions](#Fonctions)
  - [Changements](#Changements)
