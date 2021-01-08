@@ -15,9 +15,9 @@
 <img src="https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsDoubleProgress_tmp.png" alt="Screenshot(s)"
 	title="Temporary Screenshot" width="800" />
 
-[Retour menu](#Menu)
+[Back to menu](#Menu)
 
-## Fonctions
+## Features
 the Functions only concern the last two progress boxes 'DxAsCollecProgress' and 'DxAsProgress'.
 
 - Based on système with splitted model/code.
@@ -33,9 +33,36 @@ the Functions only concern the last two progress boxes 'DxAsCollecProgress' and 
      * Launch method of the task integrate a 50ms delay before to launch the task.
      * Launch method add the closing method of the window at the end of the task.
 
-[Retour menu](#Menu)
+[Back to menu](#Menu)
 
+## Changelog:
 
+<details open>
+  <summary><b>Version 2.0.0.1 (Work In Progress):</b></summary>
+
+<p>   
+- Add: A generic class inheriting 'I_ASBase' encapsulating any method in order to make it compatible for the windows.
+- Bugfix: The collec box had a bug relative to the closing.
+</p>
+</details>
+
+<details>
+  <summary><b>Version 2.0.0.0 (04/01/2021):</b></summary>
+
+<p>   
+
+- Migration from .Net FrameWork to .Net Core
+- Creation of a box progress system managing by itself a method in background by using Task.
+- System based on a total splitted pattern, with code and windows totally separated.
+- A system of interfaces and abstract classes has been created to provide a base and a pattern in order to all will be managed with a less intervention.
+- Two classes to test box progress
+- To avoid problems, a lock has been installed on Collections (thread-safe)
+</p>
+</details>
+
+[Back to menu](#Menu)
+
+***
 
 ***
 ## Help
@@ -132,4 +159,4 @@ private void test(object sender, System.Windows.RoutedEventArgs e)
 
 ### _Credits for lyrics to "Modern English" for the excellent song "Melt with you"_
 
-[Retour menu](#Menu)
+[Back to menu](#Menu)
