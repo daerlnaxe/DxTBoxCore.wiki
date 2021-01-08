@@ -45,7 +45,7 @@ Les screenshots sont temporaires
   <summary><b>Version 2.0.0.1 (En cours):</b></summary>
 
 <p>   
-- Ajout: Une classe générique dérivée d'I_ASBase en charge d'encapsuler n'importe quelle méthode passée afin de rendre compatible avec le système.
+- Ajout: Une classe générique héritant d'I_ASBase en charge d'encapsuler n'importe quelle méthode passée afin de rendre compatible avec le système.
 - Correction: La box de collec avait un bug relatif à la fermeture
 </p>
 </details>
