@@ -18,6 +18,20 @@
 ***
 
 ## Help
+
+<details open>
+  <summary>Classes</summary>
+<p>
+-  WOK
+</p>
+</details>
+
+<details open>
+  <summary>Exemples</summary>
+<p>
+-  
+</p>
+</details>
  ### Examples (button to launch):
   * Example 1: With class inheriting from I_ASBase (TestProgressCollec is a provided example you can find in the library):
 
