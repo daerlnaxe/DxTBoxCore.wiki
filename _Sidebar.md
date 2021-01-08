@@ -36,6 +36,6 @@
 <details>
   <summary>Developpement</summary>
           <ul>
-            <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box---Development-(Fr)">Carnet</a></li>      
+            <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Development-(Fr)">Carnet</a></li>      
           </ul>
 </details>
