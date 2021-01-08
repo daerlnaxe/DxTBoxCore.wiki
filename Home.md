@@ -1,6 +1,6 @@
 # Wiki State:
 - [Wiki in English](https://github.com/daerlnaxe/DxTBoxCore/wiki/Menu) (Work in Progress)
-- [Wiki en Français](https://github.com/daerlnaxe/DxTBoxCore/wiki/Menu---fr) (En cours)
+- [Wiki en Français](https://github.com/daerlnaxe/DxTBoxCore/wiki/Wiki-(fr)) (En cours)
 
 
 # Using of the Wiki / Utilisation du Wiki
