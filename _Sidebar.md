@@ -4,7 +4,7 @@
   <summary><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Wiki">English Wiki</a></summary>
   <ol>
     <!-- Box Progress --> 
-    <li>[Box Progress](https://github.com/daerlnaxe/DxTBoxCore/wiki/Box-Progress)</li>
+    <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Box-Progress">Box Progress</a></li>
     <!-- Choose Box --> 
     <li value="2"><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box">ChooseBox:</a> </li>
     <!-- Choose Box -->        
