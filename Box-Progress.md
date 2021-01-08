@@ -1,9 +1,8 @@
 ## Description
  Contains everything you need to show a progress box with a task behind launched by the box itselves (you don't have to create the task)
 
-![French Version](https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/TreeView2.png)
-![](https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsSimpleProgress.png)Temporary Screenshot
-![](https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsDoubleProgress.png)Temporary Screenshot
+![](https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsSimpleProgress_tmp.png)Temporary Screenshot
+![](https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsDoubleProgress_tmp.png)Temporary Screenshot
 
 ***
 
