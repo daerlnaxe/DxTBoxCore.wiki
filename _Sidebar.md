@@ -1,8 +1,8 @@
-<h1># Summary</h1>
+<h1>Summary</h1>
 <details>  
 <!-- Anglais --> 
   <summary>English Wiki</summary>
-  <ul>
+  <ol>
     <!-- Box Progress --> 
     <li>
       <details open="">
@@ -22,7 +22,7 @@
         </ul>
       </details>
     </li>
-  </ul>
+  </ol>
 </details>
   <!-- Français --> 
 </lu></details><details>
