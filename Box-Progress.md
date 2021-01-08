@@ -15,11 +15,9 @@
 <img src="https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsDoubleProgress_tmp.png" alt="Screenshot(s)"
 	title="Temporary Screenshot" width="800" />
 
-
-***
-
 [Retour menu](#Menu)
 
+***
 ## Help
 
 <details open>
