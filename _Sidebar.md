@@ -22,6 +22,7 @@
 <details>
   <summary>Developpement</summary>
           <ul>
-            <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Development-(Fr)">Carnet</a></li>      
+            <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Development-(Fr)">Carnet</a></li>    
+            <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Pattern-des-pages">Pattern des pages</a></li>    
           </ul>
 </details>
