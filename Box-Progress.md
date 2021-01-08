@@ -66,4 +66,4 @@
         }
 
 ```
-Credits for lyrics to "Modern Talking" for the excellent song "Melt With You"
+Credits for lyrics to "Modern English" for the excellent song "Melt with you"
