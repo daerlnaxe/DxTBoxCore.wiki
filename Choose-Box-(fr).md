@@ -1,13 +1,11 @@
+## Description
+ Contient le nécessaire pour sélectionner des fichiers ou des dossiers
+
 ## Menu:
  - [Description](#Description)
  - [Fonctions](#Fonctions)
  - [Changements](#Changements)
  - [Aide](#Aide)
-
-
-## Description
- Contient le nécessaire pour sélectionner des fichiers ou des dossiers
-
 
 ## Fonctions:
  - L'algorithme concernant la liste des fichiers et dossiers est totalement séparé de la fenêtre, réutilisable pour n'importe quelle fenêtre
