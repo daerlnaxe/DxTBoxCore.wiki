@@ -33,17 +33,17 @@
 
 <p>
    
-- Actualisation graphique et migration vers un système avec modèle
-- Correction des bugs relatifs aux images suite au passage vers .net Core
-- Dissociation code du model du reste + classe abstraite + classe héritée
-- Ajout: récupérations des dossiers spéciaux via une dll c++ managée
-- Remplacement de la recherche temps réel par une recherche lancée via Ctrl+G, moins gourmand en ressources
-- Mode alternatif fichier/dossier pour empêcher la selection de fichiers si l'on souhaite les afficher mais jamais pouvoir les sélectionner
-- Correction mise à jour du dossier en collapsant/développant un dossier en cas de modification par l'explorer
-- Correction diverses dont l'algorithme de recherche
-- Correction : Erreur sur les dossiers dont l'accès est refusé par l'OS
-- Correction : Blocage du développement quand il n'y a pas d'enfants
-- Portage de la recherche dans l'arborescence quand on remplit une textbox ou en initialisant le chemin à la création
+- Choose Folder: Graphic Actualization & migration to a model system
+- Bugfix: bugs related to pictures after migrated from .Net Framework to .Net Core
+- Split code from window to a model system + abstract class + inherited classes
+- Add: retrieving special folders via a managed c++ dll
+- Replacement of the real-time search by a search launched via Ctrl+G, less resource-intensive
+- Alternative file/folder mode to prevent files from being selected if you want to view them but without select them.
+- Bugfix: upadting problem to refresh folder when collapse/expandt in case of modification by the window explorer
+- Bugfix: various including search algorithm
+- Bugfix: Error on folder dinied by OS
+- Bugfix: Crash when expanding and no children
+- Migration of research into three datas when fill a textbox or by initializing it at the creation
 </p>
 </details>
 
