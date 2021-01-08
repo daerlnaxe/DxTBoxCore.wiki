@@ -27,9 +27,9 @@
   <!-- Français --> 
 <details>
   <summary>Wiki Fran&ccedil;ais</summary>
-  <ol value=2>
+  <ol>
     <!-- Box Progress --> 
-    <li>
+    <li value="2">
       <details open="">
         <summary>Choose Box:</summary>      
         <ul>
