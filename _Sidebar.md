@@ -23,17 +23,15 @@
 <details>
   <summary><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Wiki-(fr)">Wiki Français</a></summary>
   <ol>
-    <!-- General -->
-    <li>
-      <details open="">
-        <summary>General:</summary>      
-          <ul>
-            <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box---Development-(Fr)">Developpement</a></li>      
-          </ul>
-      </details
-    </li>
+<li></li>
     <!-- Choose Box --> 
-    <li value="3"><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box-(fr)">ChooseBox:</a>
-    </li>
+    <li value="3"><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box-(fr)">ChooseBox:</a> </li>
+
   </ol>
+</details>
+<details>
+  <summary>Developpement</summary>
+          <ul>
+            <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box---Development-(Fr)">Carnet</a></li>      
+          </ul>
 </details>
