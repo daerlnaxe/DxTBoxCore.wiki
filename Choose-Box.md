@@ -6,13 +6,13 @@
 ***
 
 ## Menu:
- - [Fonctions](#Fonctions)
- - [Changements](#Changements)
- - [Aide](#Aide)
+ - [Features](#Features)
+ - [Changelog](#Changelog)
+ - [Help](#Help)
 
 ***
 
-## Fonctions:
+## Features:
  - L'algorithme concernant la liste des fichiers et dossiers est totalement séparé de la fenêtre, réutilisable pour n'importe quelle fenêtre
  - Possibilité d'afficher les fichiers ou non.
  - Possibilité de ne pas permettre la sélection des fichiers (accélère la navigation pour l'utilisateur)
@@ -26,7 +26,7 @@
 
 ***
 
-## Changements:
+## Changelog:
 
 <details open>
   <summary><b>Version 2.0.0.1 (En cours):   </b></summary>
@@ -59,7 +59,7 @@
 
 ***
 
-## Aide:
+## Help:
 <details open>
   <summary>Classes</summary>
 <p>
