@@ -2,6 +2,8 @@
  Contains everything you need to show a progress box with a task behind launched by the box itselves (you don't have to create the task)
 
 ![](https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsSimpleProgress_tmp.png)Temporary Screenshot
+<img src="https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsSimpleProgress_tmp.png" alt="Screenshot(s)"
+	title="Whatever" width="150" height="100" />
 ![](https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsDoubleProgress_tmp.png)Temporary Screenshot
 
 ***
