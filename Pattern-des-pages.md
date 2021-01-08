@@ -22,7 +22,7 @@
 ## Changements:
 
 <details open>
-  <summary><b>Version 2.0.0.1 (En cours):</b></summary>
+  <summary><b>Version:</b></summary>
 
 <p>   
 - 
