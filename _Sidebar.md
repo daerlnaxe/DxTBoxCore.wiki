@@ -6,7 +6,7 @@
     <!-- Box Progress --> 
     <li>Box Progress:</li>
     <!-- Choose Box -->        
-    <li value="3">
+    <li value="2">
       <details open="">
         <summary>Choose Box:</summary>
         <ul>
@@ -23,9 +23,9 @@
 <details>
   <summary><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Wiki-(fr)">Wiki Français</a></summary>
   <ol>
-<li></li>
+    <li>Box Progress</li>
     <!-- Choose Box --> 
-    <li value="3"><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box-(fr)">ChooseBox:</a> </li>
+    <li value="2"><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box-(fr)">ChooseBox:</a> </li>
 
   </ol>
 </details>
