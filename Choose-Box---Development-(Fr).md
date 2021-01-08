@@ -1,6 +1,15 @@
 # Just For Me / Juste pour moi
 ## Menu:  
+ - [Todo](#Todo)
  - [Todo ChooseBox](#Todo-Choosebox):
+
+## Todo:
+ - [ ] Modifier les box pour rendre plus modulaire, quand c'est possible.
+ - [ ] Simplifier les box en utilisant soir le StringFormat, soit le multibinding converter
+ - [ ] Nettoyer un peu le code des progress
+ - [ ] Faire quelques screenshots
+ - [ ] Mettre les fonctionnalités dans le wiki
+ - [ ] Réfléchir à la dépendance d'un tracer afin d'unifier avec les applications ou faire à la place un système de messages à coupler
 
 ## Todo ChooseBox:
  - [ ] Refresh complet (En test)
