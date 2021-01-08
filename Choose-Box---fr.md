@@ -10,7 +10,11 @@
 
 ## Changements:
 
-Version 2.0.0.1 (En cours):
+<details open>
+  <summary>Version 2.0.0.1 (En cours):   </summary>
+ 
+***
+
 - Actualisation graphique et migration vers un système avec modèle
 - Correction des bugs relatifs aux images suite au passage vers .net Core
 - Dissociation code du model du reste + classe abstraite + classe héritée
@@ -22,6 +26,8 @@ Version 2.0.0.1 (En cours):
 - Correction : Erreur sur les dossiers dont l'accès est refusé par l'OS
 - Correction : Blocage du développement quand il n'y a pas d'enfants
 - Portage de la recherche dans l'arborescence quand on remplit une textbox ou en initialisant le chemin à la création
+
+</details>
 
 [Retour menu](#Menu)
 
