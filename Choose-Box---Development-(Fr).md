@@ -11,6 +11,8 @@
  - [ ] Mettre les fonctionnalités dans le wiki
  - [ ] Réfléchir à la dépendance d'un tracer afin d'unifier avec les applications ou faire à la place un système de messages à coupler
 
+[retour menu](#Menu)
+
 ## Todo ChooseBox:
  - [ ] Refresh complet (En test)
 		- graphique
@@ -31,3 +33,5 @@
  - [x] Afficher aussi les fichiers
  - [x] Peut être voir pour la recherche car ça ralentit pas mal, ou faire une icone.
  - [x] ~~Réfléchir si on doit laisser le signal remonter les parents~~ => Bug: engendre une panne cyclique
+
+[retour menu](#Menu)
