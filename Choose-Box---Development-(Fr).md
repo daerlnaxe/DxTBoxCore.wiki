@@ -1,9 +1,9 @@
 # Just For Me / Juste pour moi
 ## Menu:  
- - [Todo](#Todo)
- - [Todo ChooseBox](#Todo-Choosebox):
+ - [Commun](#Commun)
+ - [ChooseBox](#Choosebox):
 
-## Todo:
+## Commun:
  - [ ] Modifier les box pour rendre plus modulaire, quand c'est possible.
  - [ ] Simplifier les box en utilisant soir le StringFormat, soit le multibinding converter
  - [ ] Nettoyer un peu le code des progress
@@ -13,7 +13,13 @@
 
 [retour menu](#Menu)
 
-## Todo ChooseBox:
+## ChooseBox:
+# Notes: 
+ * Dans la mesure du possible un nouveau système d'algorithmes dénués d'interfaces va être créé pour manager les transferts, il devrait probablement être écrit en .net Standart.
+ * Box Choose: l'explorer de windows ne collapse pas les anciens dossiers quand on déploie une autre branche:
+		Le choix a été fait de collapser quand on utilise le mode recherche uniquement
+
+# Todo:
  - [ ] Refresh complet (En test)
 		- graphique
 		- séparer view/view-model/model
