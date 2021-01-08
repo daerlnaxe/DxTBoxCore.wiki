@@ -65,18 +65,18 @@
 <p>
 -  Models:
     * M_ChooseFolder:  
-    Classe avec des paramètres par défaut pour ne selectionner que les dossiers.
+    Class with some default settings to select only folders.
 
     * M_ChooseRaw: 
-    Classe basique directement héritée de la classe abstraite
+   Basic inherit from the abstract class.
 </p>
 </details>
   
 
 <details open>
-  <summary>Exemples:</summary>
+  <summary>Examples:</summary>
 <p>
-- Fenêtre pour ne choisir que les dossiers:
+- Window to choose only folders:
 
 ```
 TreeChoose cfe = new TreeChoose()
