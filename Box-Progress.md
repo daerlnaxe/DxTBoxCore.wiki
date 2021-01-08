@@ -54,8 +54,8 @@ private void test(object sender, System.Windows.RoutedEventArgs e)
 <details open>
   <summary><b>Example 2 (Method):</b></summary>
 <p>
-
     With a method encapsuled into the class "Maou" (a generic class to avoid to create a class if not needed)
+
 ```
 DxAsCollecProgress db2;
 // Example with a button to launch
@@ -75,7 +75,12 @@ private void test(object sender, System.Windows.RoutedEventArgs e)
 </p>
 </details>
 
- * Annex: an example of method to use with Maou
+
+<details open>
+  <summary><b>Annex method used by example 2:</b></summary>
+<p>
+  an example of method to use with Maou
+
 ```
         /// <summary>
         /// A method just to show
@@ -102,4 +107,8 @@ private void test(object sender, System.Windows.RoutedEventArgs e)
         }
 
 ```
+</p>
+</details>
+
+
 Credits for lyrics to "Modern English" for the excellent song "Melt with you"
