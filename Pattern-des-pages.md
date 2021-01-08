@@ -3,7 +3,7 @@
 
 ![](https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/) <= Screenshot(s)
 <img src="https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/" alt="Screenshot(s)"
-	title="Whatever" width="150" height="100" />
+	title="Whatever" width="800" />
 ***
 
 ## Menu:
