@@ -48,6 +48,7 @@ Les screenshots sont temporaires
 
 - Ajout: Une classe générique (Maou) héritant de I_ASBase en charge d'encapsuler n'importe quelle méthode passée afin de rendre compatible avec le système.
 - Maou est maintenant partial, on peut le compléter pour ajouter autant de paramètres que l'on veut
+- MaouEvo complète la classe Maou pour permettre l'ajout d'un paramètre, modifiant le comportement. Vous pouvez vous en inspirer pour votre usage.
 - Correction: La box de collec avait un bug relatif à la fermeture
 </p>
 </details>
