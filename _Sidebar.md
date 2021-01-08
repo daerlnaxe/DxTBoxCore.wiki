@@ -33,14 +33,7 @@
       </details
     </li>
     <!-- Choose Box --> 
-    <li value="3">
-      <details open="">
-        <summary><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box-(fr)">ChooseBox:</a></summary>      
-        <ul>
-
-          <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box-Help---fr">Help</a></li>
-        </ul>
-      </details>
+    <li value="3"><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box-(fr)">ChooseBox:</a>
     </li>
   </ol>
 </details>
