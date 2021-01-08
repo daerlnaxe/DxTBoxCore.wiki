@@ -5,6 +5,9 @@
 
 ## Commun:
  - [ ] Dissocier le code par rapport aux fenêtres
+ - [ ] Dans la mesure du possible un nouveau système d'algorithmes dénués d'interfaces va être créé pour manager les transferts, 
+( probablement être écrit en .net Standart)
+
  - [ ] Modifier les box pour rendre plus modulaire, quand c'est possible.
  - [ ] Simplifier les box en utilisant soir le StringFormat, soit le multibinding converter
  - [ ] Nettoyer un peu le code des progress
