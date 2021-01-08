@@ -18,6 +18,8 @@
 
 ***
 
+[Retour menu](#Menu)
+
 ## Help
 
 <details open>
@@ -110,5 +112,6 @@ private void test(object sender, System.Windows.RoutedEventArgs e)
 </p>
 </details>
 
-
 ### _Credits for lyrics to "Modern English" for the excellent song "Melt with you"_
+
+[Retour menu](#Menu)
