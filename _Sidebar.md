@@ -1,4 +1,4 @@
-<h1>[Summary](https://github.com/daerlnaxe/DxTBoxCore/wiki)</h1>
+<h1><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki">Summary</a></h1>
 <!-- Anglais --> 
 <details>
   <summary>English Wiki</summary>
