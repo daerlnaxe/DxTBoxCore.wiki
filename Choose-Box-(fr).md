@@ -4,8 +4,10 @@
  - [Changements](#Changements)
  - [Aide](#Aide)
 
+
 ## Description
  Contient le nécessaire pour sélectionner des fichiers ou des dossiers
+
 
 ## Fonctions:
  - L'algorithme concernant la liste des fichiers et dossiers est totalement séparé de la fenêtre, réutilisable pour n'importe quelle fenêtre
@@ -18,10 +20,10 @@
 ## Changements:
 
 <details open>
-  <summary>Version 2.0.0.1 (En cours):   </summary>
- 
-***
+  <summary><b>Version 2.0.0.1 (En cours):   </b></summary>
 
+<p>
+   
 - Actualisation graphique et migration vers un système avec modèle
 - Correction des bugs relatifs aux images suite au passage vers .net Core
 - Dissociation code du model du reste + classe abstraite + classe héritée
@@ -33,14 +35,16 @@
 - Correction : Erreur sur les dossiers dont l'accès est refusé par l'OS
 - Correction : Blocage du développement quand il n'y a pas d'enfants
 - Portage de la recherche dans l'arborescence quand on remplit une textbox ou en initialisant le chemin à la création
-
+</p>
 </details>
 
 [Retour menu](#Menu)
 
 
 ## Aide:
-### Classes
+<details open>
+  <summary>Classes</summary>
+
 -  Models:
     * M_ChooseFolder:  
     Classe avec des paramètres par défaut pour ne selectionner que les dossiers.
@@ -48,9 +52,14 @@
     * M_ChooseRaw: 
     Classe basique directement héritée de la classe abstraite
 
+</details>
+  
+**
+  
+<details open>
+  <summary>Exemples:</summary>
 
-### Examples:
-* Fenêtre pour ne choisir que les dossiers:
+- Fenêtre pour ne choisir que les dossiers:
 
 ```
 TreeChoose cfe = new TreeChoose()
