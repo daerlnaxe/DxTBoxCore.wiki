@@ -1,8 +1,8 @@
 ## Menu:
  - [Description](#Description)
- - [Fonctions](#Fonctions)
- - [Changements](#Changements)
- - [Aide](#Aide)
+ - [Features](#Features)
+ - [Changelog](#Changelog)
+ - [Help](#Help)
 
 ***
 
