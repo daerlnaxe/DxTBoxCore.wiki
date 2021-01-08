@@ -61,7 +61,7 @@ Les screenshots sont temporaires
 - Un système d'interfaces et de classes abstraites a été créé pour fournir une base et un pattern pour que tout soi géré avec le minimum d'intervention derrière
 - Deux classes existent pour tester les box progress
 - On lancera toujours le code à partir de l'event Loaded de la fenêtre.
-- Pour ne pas rencontrer de soucis sur les collections un locker a été installé (thread-safe)
+- Pour ne pas rencontrer de soucis sur les collections un verrou a été installé (thread-safe)
 </p>
 </details>
 
