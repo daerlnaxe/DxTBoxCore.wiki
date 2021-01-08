@@ -42,14 +42,14 @@
 
 ## Aide:
 <details open>
-  <summary>Classes</summary>
+  <summary><b>Classes</b></summary>
 <p>
 -  
 </p>
 </details>
 
 <details open>
-  <summary>Exemples</summary>
+  <summary><b>Exemples</b></summary>
 <p>
 -  
 </p>
