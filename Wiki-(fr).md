@@ -8,7 +8,7 @@
 <details open>
   <summary ><b>Menu<b></summary>
   <ol>
-    <li>Box Progress</li>
+    <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Box-Progress-(fr)">Box Progress</a></li>
     <!-- Choose Box --> 
     <li value="2"><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box-(fr)">ChooseBox:</a> </li>
 
