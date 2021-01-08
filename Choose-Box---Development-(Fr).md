@@ -1,8 +1,8 @@
 # Just For Me / Juste pour moi
 ## Menu:  
- - [Todo ChooseBox](Todo Choosebox):
+ - [Todo ChooseBox](Todo-Choosebox):
 
-## Todo ChooseBox:
+## <a name="Todo-Choosebox">Todo ChooseBox</a>:
  - [ ] Refresh complet (En test)
 		- graphique
 		- séparer view/view-model/model
