@@ -14,6 +14,9 @@
  - Possibilité de ne pas permettre la sélection des fichiers (accélère la navigation pour l'utilisateur)
  - Anglais/Français (dépend du langage de l'os, voir dans DxTBLang pour ajouter une langue)
  - Fonction de recherche dans les branches pour retrouver un chemin, stoppe à la dernière partie valable du chemin
+ - Possibilité de masquer des dossiers
+ - Deux classes déjà implémentées permettent de rapidement paramétrer le model à passer
+ - Contient une classe abstract contenant le principal algorithme, commun pour les fichiers et dossiers.
 
 [Retour menu](#Menu)
 
