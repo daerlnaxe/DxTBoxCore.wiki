@@ -44,21 +44,20 @@
 ## Aide:
 <details open>
   <summary>Classes</summary>
-
+<p>
 -  Models:
     * M_ChooseFolder:  
     Classe avec des paramètres par défaut pour ne selectionner que les dossiers.
 
     * M_ChooseRaw: 
     Classe basique directement héritée de la classe abstraite
-
+</p>
 </details>
   
-**
-  
+
 <details open>
   <summary>Exemples:</summary>
-
+<p>
 - Fenêtre pour ne choisir que les dossiers:
 
 ```
@@ -74,6 +73,8 @@ TreeChoose cfe = new TreeChoose()
 
 cfe.ShowDialog();
 ```
+</p>
+</details>
 
 [Retour menu](#Menu)
 
