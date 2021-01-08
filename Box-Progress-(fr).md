@@ -1,3 +1,12 @@
+## Menu:
+ - [Description](#Description)
+ - [Fonctions](#Fonctions)
+ - [Changements](#Changements)
+ - [Aide](#Aide)
+
+***
+
+
  * Boites de progression (simple et double):
 	- Basé sur un système avec modele à part.
  	- Systeme d'interfaces et classes abstraites afin de permettre d'autres modeles.
@@ -79,4 +88,5 @@
 
 ```
 
-Crédit pour les paroles au groupe "Modern English" pour l'excellente chanson "Melt with you"
+## _Crédit pour les paroles au groupe "Modern English" pour l'excellente chanson "Melt with you"_
+[Retour menu](#Menu)
