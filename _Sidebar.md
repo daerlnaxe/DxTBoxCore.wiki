@@ -1,4 +1,4 @@
-<h1># Summary</h1>
+<h1>Summary</h1>
 <!-- Anglais --> 
 <details>
   <summary>English Wiki</summary>
