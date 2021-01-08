@@ -3,7 +3,7 @@
 - [Wiki en Français](https://github.com/daerlnaxe/DxTBoxCore/wiki/Menu---fr) (En cours)
 
 
-# Using of the Wiki / Utilisation du wiki
+# Using of the Wiki / Utilisation du Wiki
 - You can browse through the wiki by the right menu according to your preferred language.
 - Vous pouvez naviguer dans le wiki par le menu de droite en fonction de votre langue préférée.
 
