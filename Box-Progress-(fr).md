@@ -57,12 +57,9 @@
 </p>
 </details>
 
-
 [Retour menu](#Menu)
 
-
-[Retour menu](#Menu)
-
+***
 
 ## Aide
  ### Exemples (lancement par un bouton):
