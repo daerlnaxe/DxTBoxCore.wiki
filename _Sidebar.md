@@ -17,7 +17,8 @@
       <details open="">
         <summary>Choose Box:</summary>
         <ul>
-          <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box---Features) - [Help](https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box---Help">Features</a>
+          <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box---Features">Features</a></li>
+          <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box---Help">Help</li>
           </li> 
         </ul>
       </details>
