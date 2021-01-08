@@ -8,7 +8,7 @@
       <details open="">
         <summary>Box Progress:</summary>
         <ul>          
-          <li value=2><a href="&quot;https://github.com/daerlnaxe/DxTBoxCore/wiki/Box-Progress---Help">Help</a></li>
+          <li value=2><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Box-Progress---Help">Help</a></li>
         </ul>
         </details>
     </li>
