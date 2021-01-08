@@ -3,7 +3,13 @@
  - [Changements](#Changements)
  - [Aide](#Aide)
 
+## Description
+ Contient le nécessaire pour sélectionner des fichiers ou des dossiers
+
 ## Fonctions:
+ - L'algorithme concernant la liste des fichiers et dossiers est totalement séparé de la fenêtre, réutilisable pour n'importe quelle fenêtre
+ - Possibilité d'afficher les fichiers ou non.
+ - Possibilité de ne pas permettre la sélection des fichiers (accélère la navigation pour l'utilisateur)
 
 [Retour menu](#Menu)
 
@@ -34,15 +40,16 @@
 
 ## Aide:
 ### Classes
-## Models:
-* M_ChooseFolder:  
-  Class with some default settings to select only folders.
+-  Models:
+    * M_ChooseFolder:  
+    Classe avec des paramètres par défaut pour ne selectionner que les dossiers.
 
-* M_ChooseRaw:  
-  Basic inherit from the abstract class.
+    * M_ChooseRaw: 
+    Classe basique directement héritée de la classe abstraite
 
-## Examples:
-* Window to choose only folders
+
+### Examples:
+* Fenêtre pour ne choisir que les dossiers:
 
 ```
 TreeChoose cfe = new TreeChoose()
