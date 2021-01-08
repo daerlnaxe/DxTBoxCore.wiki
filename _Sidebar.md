@@ -13,7 +13,7 @@
         </details>
     </li>
     <!-- Choose Box -->        
-    <li>
+    <li value="3">
       <details open="">
         <summary>Choose Box:</summary>
         <ul>
@@ -30,14 +30,22 @@
 <details>
   <summary><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Menu---fr">Wiki Français</a></summary>
   <ol>
-    <!-- Box Progress --> 
-    <li value="2">
+    <!-- General -->
+    <li>
+      <details open="">
+        <summary>General:</summary>      
+          <ul>
+            <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box---Development-(Fr)">Developpement</a></li>      
+          </ul>
+      </details
+    </li>
+    <!-- Choose Box --> 
+    <li value="3">
       <details open="">
         <summary>Choose Box:</summary>      
         <ul>
           <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/ChooseBox-Changelog---fr">Changements</a></li>
           <li><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box-Help---fr">Help</a></li>
-          <li value=3><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Choose-Box---Development-(Fr)">Developpement</a></li>
         </ul>
       </details>
     </li>
