@@ -7,7 +7,7 @@
 ***
 
 ## Description
- Contains everything you need to show a progress box with a task behind launched by the box itselves (you don't have to create the task)
+ Contient tout ce dont vous avez besoin pour afficher une boite gérant la progression d'une tâche en fond, lancée par la box elle-même (vous n'avez pas besoin de créer la tâche)
 
 <img src="https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsSimpleProgress_tmp.png" alt="Screenshot(s)"
 	title="Temporary Screenshot" width="800" />
