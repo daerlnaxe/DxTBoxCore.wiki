@@ -1,7 +1,7 @@
 <h1><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki">Summary</a></h1>
 <!-- Anglais --> 
 <details>
-  <summary>English Wiki</summary>
+  <summary><a href="https://github.com/daerlnaxe/DxTBoxCore/wiki/Menu">English Wiki</a></summary>
   <ol>
     <!-- Box Progress --> 
     <li>
