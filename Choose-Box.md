@@ -22,7 +22,7 @@
  - Deux classes déjà implémentées permettent de rapidement paramétrer le model à passer
  - Contient une classe abstract contenant le principal algorithme, commun pour les fichiers et dossiers.
 
-[Retour menu](#Menu)
+[Back to menu](#Menu)
 
 ***
 
@@ -51,11 +51,11 @@
 <details>
   <summary><b>Version 2.0.0.0:   </b></summary>
 <p>   
-- Migration de .net Framework à .Net Core
+- Migration from .net Framework to .Net Core
 </p>
 </details>
 
-[Retour menu](#Menu)
+[Back to menu](#Menu)
 
 ***
 
@@ -94,6 +94,6 @@ cfe.ShowDialog();
 </p>
 </details>
 
-[Retour menu](#Menu)
+[Back to menu](#Menu)
 
 
