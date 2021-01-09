@@ -7,7 +7,7 @@
 ***
 
 ## Description
- Contains everything you need to show a progress box with a task behind launched by the box itselves (you don't have to create the task)
+ Contains everything you need to show a progress box with a task behind launched by the box it selves (you don't have to create the task)
 
 <img src="https://raw.githubusercontent.com/daerlnaxe/DxTBoxCore/main/Screenshots/AsSimpleProgress_tmp.png" alt="Screenshot(s)"
 	title="Temporary Screenshot" width="800" />
@@ -20,8 +20,8 @@
 ## Features
 the Functions only concern the last two progress boxes 'DxAsCollecProgress' and 'DxAsProgress'.
 
-- Based on système with splitted model/code.
-- System of interfaces and asbtract classes in order to permit using with different models.
+- Based on system with split model/code.
+- System of interfaces and abstract classes in order to permit using with different models.
      * Interface system 'I_ASBase' has a token to stop the task.
      * Interface system 'I_ASBase' has a boolean to pause task if you integrate it to your algorithm.
 - About the windows:
@@ -43,8 +43,7 @@ the Functions only concern the last two progress boxes 'DxAsCollecProgress' and 
 <p> 
   
 - Add: A generic class inheriting 'I_ASBase' encapsulating any method in order to make it compatible for the windows.
-- Maou is now partial, you can complete it to add as many parameters you need.
-- MaouEvo complements the Maou class to allow you to pass a parameter, modifying the behaviour. You can use it as inspiration to create a class for your own use.
+- MaouEvo complements the Maou class to allow you to pass a parameter, modifying the behavior. You can use it as inspiration to create a class for your own use.
 - Bugfix: The collec box had a bug relative to the closing.
 </p>
 </details>
@@ -56,7 +55,7 @@ the Functions only concern the last two progress boxes 'DxAsCollecProgress' and 
 
 - Migration from .Net FrameWork to .Net Core
 - Creation of a box progress system managing by itself a method in background by using Task.
-- System based on a total splitted pattern, with code and windows totally separated.
+- System based on a total split pattern, with code and windows totally separated.
 - A system of interfaces and abstract classes has been created to provide a base and a pattern in order to all will be managed with a less intervention.
 - Two classes to test box progress
 - To avoid problems, a lock has been installed on Collections (thread-safe)
@@ -104,7 +103,7 @@ private void test(object sender, System.Windows.RoutedEventArgs e)
 <details open>
   <summary><b>Example 2 (Method):</b></summary>
 <p>
-    With a method encapsuled into the class "Maou" (a generic class to avoid to create a class if not needed)
+    With a method encapsulated into the class "Maou" (a generic class to avoid to create a class if not needed)
 
 ```
 DxAsCollecProgress db2;
