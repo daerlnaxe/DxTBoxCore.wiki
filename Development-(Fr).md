@@ -24,6 +24,7 @@
    * Le choix a été fait de collapser quand on utilise le mode recherche uniquement
 
 ### Todo:
+ - [ ] Bug sur l'algorithme de recherche à cause de l'expand qui peuple les dossiers + la fermeture des dossiers enfants (décalage entre le signal de l'event et la population du sous dossier, sur les chemins longs)
  - [ ] Refresh complet (En test)
 		- graphique
 		- séparer view/view-model/model
