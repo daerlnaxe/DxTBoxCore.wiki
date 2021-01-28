@@ -4,6 +4,7 @@
  - [ChooseBox](#Choosebox):
 
 ## Commun:
+ - [ ] Rajouter une section pour les passwordbox
  - [ ] Dissocier le code par rapport aux fenêtres
  - [ ] Dans la mesure du possible un nouveau système d'algorithmes dénués d'interfaces va être créé pour manager les transferts, 
 ( probablement être écrit en .net Standart)
