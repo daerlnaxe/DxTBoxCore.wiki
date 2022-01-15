@@ -38,6 +38,12 @@ the Functions only concern the last two progress boxes 'DxAsCollecProgress' and 
 ## Changelog:
 
 <details open>
+
+  <summary><b>Version 2.0.1.4 (Work In Progress):</b></summary>
+<p> A little correction on DxProgressB1</p>
+</details>
+
+<details open>
   <summary><b>Version 2.0.0.1 (Work In Progress):</b></summary>
 
 <p> 
